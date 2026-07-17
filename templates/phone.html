@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Telephones</title>
+</head>
+<body>
+
+<h1>Telephone List</h1>
+
+{% for phone in telephones %}
+    <div style="border:1px solid #ccc; padding:15px; margin:15px;">
+        <h2>{{ phone.model }}</h2>
+
+        {% if phone.image %}
+            <img src="{{ phone.image.url }}" width="200">
+        {% endif %}
+
+        <p><strong>Color:</strong> {{ phone.color }}</p>
+        <p><strong>RAM:</strong> {{ phone.ram }} GB</p>
+        <p><strong>Price:</strong> ${{ phone.price }}</p>
+        <p>{{ phone.description }}</p>
+    </div>
+{% endfor %}
+
+</body>
+</html>

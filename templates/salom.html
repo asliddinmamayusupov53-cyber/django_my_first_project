@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ASOSIY MENU</title>
+</head>
+<body>
+ASOSIY MENU
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .btn {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #333;
+            background-color: #f9f9f9;
+            font-size: 18px;
+            font-weight: bold;
+            color: blue;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+
+        .btn:hover {
+            background-color: rebeccapurple;
+            color: #fff;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="{% url 'cars' %}" class="btn">Cars</a>
+        <a href="{% url 'kitobcha' %}" class="btn">Books</a>
+        <a href="{% url 'person'%}" class="btn">Person</a>
+        <a href="{% url 'occupetion' %}" class="btn">occupation</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<style>
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: black;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+</style>
+
+<table>
+    <thead>
+        <tr>
+            <th>nomi</th>
+            <th>maqsad</th>
+            <th>maosh</th>
+            <th>libosi</th>
+            <th>korxonasi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for x in ocception %}
+        <tr>
+            <td>{{ x.nomi }}</td>
+            <td>{{ x.maqsadi }}</td>
+            <td>{{ x.maosh }}</td>
+            <td>{{ x.libosi }}</td>
+            <td>{{ x.korxonasi }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
